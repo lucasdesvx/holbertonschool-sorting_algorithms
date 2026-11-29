@@ -24,7 +24,7 @@ static void quick_sort_recursive(int *array, size_t low, size_t high,
 	{
 		if (array[j] < pivot)
 		{
-			if (i != j)
+			if (i != j && array[i] != array[j])
 			{
 				temp = array[i];
 				array[i] = array[j];
@@ -35,7 +35,7 @@ static void quick_sort_recursive(int *array, size_t low, size_t high,
 		}
 	}
 
-	if (i != high)
+	if (i != high && array[i] != array[high])
 	{
 		temp = array[i];
 		array[i] = array[high];
